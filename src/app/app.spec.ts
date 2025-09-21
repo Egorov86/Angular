@@ -18,6 +18,8 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, magnitogorsk-app');
+    //expect(compiled.querySelector('h1')?.textContent).toContain('Hello, Magnitogorsk-app');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Population 1 500 000');
+    expect(compiled.querySelector('h1')?.textContent).toContain('A metallurgical city! A Hero City');
   });
 });

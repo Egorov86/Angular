@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "./dist/magnitogorsk-app/index.html",
+      "use": "@vercel/static"
+    },
+    {
+      "src": "./dist/magnitogorsk-app/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/.*",
+      "dest": "/"
+    }
+  ]
+}
